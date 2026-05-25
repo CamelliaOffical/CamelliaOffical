@@ -125,6 +125,6 @@ I like building random tools, bots, mods, scripts and things that probably start
 
 ## Random fact
 
-I have around **3k hours in Minecraft**.
+I have around **3k hours in Geometry Dash**.
 
 What am I supposed to do about it?
