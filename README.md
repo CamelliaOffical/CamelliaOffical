@@ -66,15 +66,19 @@ I like building random tools, bots, mods, scripts and things that probably start
 - [@SDCCardsBot](https://t.me/SDCCardsBot) — duo project
 - [@SHARKofficalaAi](https://t.me/SHARKofficalaAi) — my AI Telegram bot
 - [@CamelliaOsuBot](https://t.me/CamelliaOsuBot) — osu! levels/users/beatmaps bot
+- [@GDMacroConverterBot](https://t.me/GDMacroConverterBot) — GD Macro Converter
+- [@gdm_modding_bot](https://t.me/gdm_modding_bot) — Bot for GDModding channel
+- [@gdm_post_helper_bot](https://t.me/gdm_post_helper_bot) — (same for gdmodding)
 
 ---
 
 ## Achievements
 
 - NTO Winner — National Technology Olympiad in Programming
+- GDMacros Owner
 - CherryGram second developer
 - GD Backend owner
-- GDM Modding staff
+- GDModding staff
 - Reverse engineering and protection research
 - Built multiple Telegram bots, GD tools and automation projects
 
