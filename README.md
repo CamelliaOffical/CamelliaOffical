@@ -42,7 +42,6 @@ I like building random tools, bots, mods, scripts and things that probably start
 
 ## Currently working on
 
-- [AstralBot](https://astral-bot.com/)
 - [EdiTools](https://editool.ru/)
 - [xdBot](https://t.me/gdmacros/14279)
 - GdTrain
